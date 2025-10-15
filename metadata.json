@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 三全货物识别系统",
+  "description": "一个使用AI识别上传图片中三全品牌货物的Web应用程序。用户可以上传货物图片，系统将智能分析并列出识别出的产品名称、描述和数量。",
+  "requestFramePermissions": []
+}
